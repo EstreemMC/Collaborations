@@ -19,7 +19,7 @@ On the code in these repos, I only helped with pseudocode, state machine and aut
 
 ## VEX coaxial swerve drivetrain
 
-A VEX coaxial swerve drivetrain from 10th grade, built before the FTC swerve. The code was originally kept in Google Docs and is being moved into a repo now.
+A VEX coaxial swerve drivetrain from 10th grade, built before the FTC swerve.
 
 My part: the design of each swerve pod, the programming and tuning of each pod, and the early brainstorming for the code.
 
