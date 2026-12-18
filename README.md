@@ -6,7 +6,7 @@ These are all the projects I've collaborated on where I don't own the repository
 | --- | --- | --- | --- |
 | FTC #18466 Mastermindz, 2025–26 | [Mastermindz-2025-2026-Decode](https://github.com/Mastermindz-Team-18466/Mastermindz-2025-2026-Decode) | [Mastermindz FTC #18466](https://github.com/Mastermindz-Team-18466) | Mastermindz team |
 | FTC #18466 Mastermindz, 2024–25 | [Mastermindz-2024-2025-IntoTheDeep](https://github.com/Mastermindz-Team-18466/Mastermindz-2024-2025-IntoTheDeep) | Mastermindz FTC #18466 | Mastermindz team |
-| VEX coaxial swerve drivetrain | Link coming soon | VEX teammate | VEX teammate |
+| VEX coaxial swerve drivetrain | Link coming soon | Prasham Yadothare | Prasham Yadothare, Vihan Pillay, Yashmit Sunkara, Riddhish Saravanan |
 | PokerLenz: AI poker glasses + watch | [superiorcave/PokerLenz](https://github.com/superiorcave/PokerLenz) | Prasham Yadothare | Prasham Yadothare, Rohan Devnani, Yashmit Sunkara |
 | Spatial Management: RSSI Wi-Fi tracker | [superiorcave/SpatialManagement](https://github.com/superiorcave/SpatialManagement) | Prasham Yadothare | Prasham Yadothare, Rohan Devnani, Yashmit Sunkara |
 | Poker-playing robot arm | [superiorcave/HackClubPrototypePokerRobot](https://github.com/superiorcave/HackClubPrototypePokerRobot) | Prasham Yadothare | Prasham Yadothare, Nachu Thenappan |
@@ -19,7 +19,9 @@ On the code in these repos, I only helped with pseudocode, state machine and aut
 
 ## VEX coaxial swerve drivetrain
 
-A coaxial swerve drivetrain I designed and built in VEX in 10th grade, before building the FTC swerve. The code was originally kept in Google Docs and is being moved into a repo now.
+A VEX coaxial swerve drivetrain from 10th grade, built before the FTC swerve. The code was originally kept in Google Docs and is being moved into a repo now.
+
+My part: the design of each swerve pod, the programming and tuning of each pod, and the early brainstorming for the code.
 
 ## PokerLenz: AI poker glasses + watch
 
